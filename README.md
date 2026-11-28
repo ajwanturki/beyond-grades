@@ -77,3 +77,25 @@ Figures are available in the portfolio case study linked above.
 - **Motivation and exam scores:** Average motivation generally rises with exam scores; this is an association, not a causal finding.
 
 - **Sleep and time management:** The heatmap compares average exam scores across sleep and time-management bins.
+
+<!-- PROJECT-GALLERY-START -->
+
+## Project Gallery
+
+### Diet Exercise
+
+![Diet Exercise](assets/diet-exercise.png)
+
+### Motivation
+
+![Motivation](assets/motivation.png)
+
+### Sleep Time
+
+![Sleep Time](assets/sleep-time.png)
+
+### Study Environment
+
+![Study Environment](assets/study-environment.png)
+
+<!-- PROJECT-GALLERY-END -->
