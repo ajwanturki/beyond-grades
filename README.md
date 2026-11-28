@@ -82,20 +82,32 @@ Figures are available in the portfolio case study linked above.
 
 ## Project Gallery
 
-### Diet Exercise
+### Diet, exercise and stress
 
-![Diet Exercise](assets/diet-exercise.png)
+![Diet, exercise and stress](assets/diet-exercise.png)
 
-### Motivation
+Displayed average stress values remain close to 5 across the groups.
 
-![Motivation](assets/motivation.png)
+### Motivation and exam scores
 
-### Sleep Time
+![Motivation and exam scores](assets/motivation.png)
 
-![Sleep Time](assets/sleep-time.png)
+Average motivation generally rises with exam scores; this is an association, not a causal finding.
 
-### Study Environment
+### Sleep and time management
 
-![Study Environment](assets/study-environment.png)
+![Sleep and time management](assets/sleep-time.png)
+
+The heatmap compares average exam scores across sleep and time-management bins.
+
+### Study environment and exam scores
+
+![Study environment and exam scores](assets/study-environment.png)
+
+The quiet room has the highest displayed average (91.259), compared with 85.628 for the dorm.
 
 <!-- PROJECT-GALLERY-END -->
+
+
+<!-- PORTFOLIO-LINK -->
+[Read the full case study](https://ajwanturki.github.io/projects/student-habits-performance.html)
